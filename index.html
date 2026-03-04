@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Órbitas Planetarias</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="./index.html">Órbitas Planetarias</a></li>
+            <li><a href="./operaciones.html">Operaciones</a></li>
+            <li><a href="./planetas.html">Sistema Solar</a></li>
+            <li><a href="./desarrollador.html">Datos Órbitales</a></li>
+        </ul>
+    </nav>
+    <h1>Órbitas Planetarias</h1>
+    <div id="canvasContainer">
+        <div class="error-container">
+            <p id="errorContainer"></p>
+            <button id="openPopup">Mostrar Información Útil</button> <!-- Botón agregado aquí -->
+        </div>
+        <div id="informationArea" style="display: none;"> <!-- Oculta el área de información por defecto -->
+            <p><b>Error Cuadrático Medio Por Planeta</b></p>
+            <p>El <b>error cuadrático medio por planeta</b> es una medida utilizada para evaluar la precisión de las predicciones de órbitas 
+                planetarias en comparación con las observaciones reales. En el contexto de tu simulación, este error te proporciona una 
+                comprensión cuantitativa de cuán cerca están las posiciones predichas de los planetas de las posiciones observadas.</p>
+            <p><b>La utilidad de esta medida radica en varios aspectos:</b></p>
+            <ul>
+                <li><b>Validación del Modelo:</b> Permite verificar la precisión del modelo utilizado para simular las órbitas planetarias. 
+                    Un bajo error cuadrático medio sugiere que el modelo es capaz de reproducir fielmente el comportamiento orbital de 
+                    los planetas, mientras que un error más alto indica posibles deficiencias en el modelo que necesitan ser abordadas.</li>
+                <li><b>Ajuste de Parámetros:</b> Cuando se observa un error cuadrático medio significativo, puede indicar la necesidad de 
+                    ajustar los parámetros del modelo, como las velocidades angulares o las excentricidades orbitales. Estos ajustes 
+                    pueden mejorar la precisión de la simulación y llevar las predicciones más cerca de las observaciones reales.</li>
+                <li><b>Identificación de Discrepancias:</b> El análisis del error cuadrático medio por planeta puede ayudar a identificar 
+                    discrepancias específicas entre las predicciones del modelo y los datos observacionales. Estas discrepancias pueden 
+                    señalar áreas problemáticas en la simulación que requieren una investigación más detallada.</li>
+                <li><b>Contribuciones Científicas:</b> Además de ser una herramienta para la validación y ajuste de modelos, el cálculo 
+                    del error cuadrático medio puede contribuir al avance del conocimiento científico en el campo de la astronomía. 
+                    Proporciona una base cuantitativa para evaluar y comparar diferentes modelos de órbitas planetarias, así como para 
+                    comprender mejor la dinámica orbital en el sistema solar y más allá.</li>
+            </ul>
+            <p>El error cuadrático medio por planeta es una métrica valiosa que proporciona información crítica sobre la precisión de las
+                 simulaciones de órbitas planetarias y su concordancia con las observaciones reales, lo que es fundamental para la 
+                 investigación científica en astronomía y dinámica orbital.</p>
+            <button id="closeButton">Cerrar</button> <!-- Botón de cerrar agregado aquí -->
+        </div>
+        <!-- Aumenta el ancho y la altura del lienzo -->
+        <canvas id="orbitCanvas" width="1000" height="1400"></canvas>
+        <br><br><br><br>
+    </div>
+    <script src="js.js"></script>
+</body>
+</html>

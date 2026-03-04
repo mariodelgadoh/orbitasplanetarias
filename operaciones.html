@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operaciones Matemáticas</title>
+    <link rel="stylesheet" href="./css/operaciones.css">
+    <link rel="stylesheet" href="./css/botones.css"> <!-- Agregamos el archivo de estilos para los botones -->
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="./index.html">Órbitas Planetarias</a></li>
+            <li><a href="./operaciones.html">Operaciones</a></li>
+            <li><a href="./planetas.html">Sistema Solar</a></li>
+            <li><a href="./desarrollador.html">Datos Órbitales</a></li>
+        </ul>
+    </nav>
+    <div class="content">
+        <h1>Operaciones Matemáticas</h1>
+        <div class="form-container">
+            <form id="mathForm">
+                <div class="form-group">
+                    <label for="numPlanets">Número de Planetas:</label>
+                    <input type="number" id="numPlanets" value="1" min="1" max="9">
+                </div>
+                <div id="planetData"></div> <!-- Contenedor para los campos de entrada de datos del planeta -->
+                <div class="button-group">
+                    <button type="button" id="infoButton">¿Qué es Anomalía Media (M)?</button>
+                    <button type="button" id="eccentricityButton">¿Qué es Excentricidad (e)?</button>
+                    <button type="button" id="enterDataButton">Ingresar Datos</button>
+                    <button type="button" id="sumButton">Calcular Error Cuadrático Medio</button>
+                    <button type="button" id="clearButton">Limpiar</button>                    
+                </div>
+                <div class="button-group">
+                    <a href="./desarrollador.html" class="button">Acerca de los valores</a>
+                </div>
+            </form>
+        </div>
+        <div id="output"></div>
+        <div id="totalValues"></div> <!-- Mostrará la suma total de Anomalía Media y Excentricidad -->
+    </div>
+
+    <script src="./js/operaciones.js"></script>
+</body>
+</html>

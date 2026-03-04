@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Solar</title>
+    <link rel="stylesheet" href="./css/planetas.css">
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="./index.html">Órbitas Planetarias</a></li>
+            <li><a href="./operaciones.html">Operaciones</a></li>
+            <li><a href="./planetas.html">Sistema solar</a></li>
+            <li><a href="./desarrollador.html">Datos Órbitales</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Sistema Solar</h1>
+    </header>
+
+    <div class="container">
+        <div class="solar-system-description">
+            <p>El sistema solar es un conjunto formado por el Sol y los cuerpos celestes que orbitan a su alrededor, incluyendo planetas, lunas, asteroides, cometas y otros objetos.</p>
+            <p>El Sol es una estrella de tipo espectral G2 que proporciona la energía necesaria para mantener la vida en la Tierra y es el centro gravitacional alrededor del cual giran los demás cuerpos del sistema solar.</p>
+            <p>Los planetas del sistema solar se dividen en dos grupos principales: los planetas interiores (Mercurio, Venus, Tierra y Marte) y los planetas exteriores (Júpiter, Saturno, Urano y Neptuno).</p>
+        </div>
+
+        <img src="./img/sistema_solar.png" alt="Sistema Solar" class="solar-system-image">
+
+        <div class="planetas-container">
+            <!-- Aquí van los planetas y otros cuerpos celestes -->
+        </div>
+    </div>
+
+    <div class="planetas-container">
+        <!-- Planetas -->
+        <div class="planeta" id="mercurio">
+            <img src="./img/mercurio.png" alt="Mercurio">
+            <h2>Mercurio</h2>
+            <button onclick="mostrarInfo('info-mercurio')">Saber Más</button>
+            <div class="info" id="info-mercurio">
+                <p>
+                    Mercurio es el planeta más cercano al Sol y el más pequeño del sistema solar. Tiene una superficie cubierta de 
+                    cráteres y llanuras oscuras. Su atmósfera es delgada y su temperatura varía drásticamente entre el día y la noche 
+                    debido a su cercanía al Sol.</p>
+                <button onclick="ocultarInfo('info-mercurio')">Ocultar Información</button>
+            </div>
+        </div>
+        <div class="planeta" id="venus">
+            <img src="./img/venus.png" alt="Venus">
+            <h2>Venus</h2>
+            <button onclick="mostrarInfo('info-venus')">Saber Más</button>
+            <div class="info" id="info-venus">
+                <p>Venus es el segundo planeta más cercano al Sol, conocido por su atmósfera densa y caliente compuesta principalmente 
+                    de dióxido de carbono. Tiene una superficie abrasadora con temperaturas superiores a 450 grados Celsius y su 
+                    rotación es lenta y retrógrada.</p>
+                <button onclick="ocultarInfo('info-venus')">Ocultar Información</button>
+            </div>
+        </div>
+        <div class="planeta" id="tierra">
+            <img src="./img/tierra.png" alt="Tierra">
+            <h2>Tierra</h2>
+            <button onclick="mostrarInfo('info-tierra')">Saber Más</button>
+            <div class="info" id="info-tierra">
+                <p>La Tierra es el tercer planeta desde el Sol y único conocido por albergar vida. Tiene una atmósfera única, 
+                    agua en abundancia y una diversidad de ecosistemas. Su luna influye en las mareas y otras condiciones naturales.</p>
+                <button onclick="ocultarInfo('info-tierra')">Ocultar Información</button>
+            </div>
+        </div>
+        <div class="planeta" id="marte">
+            <img src="./img/marte.png" alt="Marte">
+            <h2>Marte</h2>
+            <button onclick="mostrarInfo('info-marte')">Saber Más</button>
+            <div class="info" id="info-marte">
+                <p>
+                    Marte, el cuarto planeta desde el Sol, es famoso por su tono rojizo y su atmósfera delgada de dióxido de carbono. 
+                    Tiene características geológicas variadas, como montañas, cañones y llanuras, y ha intrigado a los científicos por 
+                    su pasado acuático y la posibilidad de vida.
+                </p>
+                <button onclick="ocultarInfo('info-marte')">Ocultar Información</button>
+            </div>
+        </div>
+        <div class="planeta" id="jupiter">
+            <img src="./img/jupiter.png" alt="Júpiter">
+            <h2>Júpiter</h2>
+            <button onclick="mostrarInfo('info-jupiter')">Saber Más</button>
+            <div class="info" id="info-jupiter">
+                <p>Júpiter, el quinto planeta desde el Sol, es el más grande del sistema solar y está compuesto principalmente de 
+                    hidrógeno y helio. Tiene una atmósfera densa con bandas de nubes y la Gran Mancha Roja. Además, tiene numerosas 
+                    lunas, como Europa, que podría tener océanos bajo su superficie.</p>
+                <button onclick="ocultarInfo('info-jupiter')">Ocultar Información</button>
+            </div>
+        </div>
+        <div class="planeta" id="saturno">
+            <img src="./img/saturno.png" alt="Saturno">
+            <h2>Saturno</h2>
+            <button onclick="mostrarInfo('info-saturno')">Saber Más</button>
+            <div class="info" id="info-saturno">
+                <p>Saturno, el sexto planeta desde el Sol, es conocido por sus espectaculares anillos compuestos de hielo y roca. 
+                    Es un gigante gaseoso con una atmósfera similar a Júpiter, con bandas de nubes y una tormenta hexagonal en su polo 
+                    norte. Tiene numerosas lunas, incluida Titán, con una atmósfera densa y rica en nitrógeno.</p>
+                <button onclick="ocultarInfo('info-saturno')">Ocultar Información</button>
+            </div>
+        </div>
+        <div class="planeta" id="urano">
+            <img src="./img/urano.png" alt="Urano">
+            <h2>Urano</h2>
+            <button onclick="mostrarInfo('info-urano')">Saber Más</button>
+            <div class="info" id="info-urano">
+                <p>Urano, el séptimo planeta desde el Sol, es un gigante de hielo con una inclinación axial extrema que lo hace girar de
+                     lado. Su atmósfera de hidrógeno y helio contiene metano, dándole un color azul verdoso. Tiene anillos y lunas, como
+                     Miranda, conocida por su terreno variado.</p>
+                <button onclick="ocultarInfo('info-urano')">Ocultar Información</button>
+            </div>
+        </div>
+        <div class="planeta" id="neptuno">
+            <img src="./img/neptuno.png" alt="Neptuno">
+            <h2>Neptuno</h2>
+            <button onclick="mostrarInfo('info-neptuno')">Saber Más</button>
+            <div class="info" id="info-neptuno">
+                <p>Neptuno, el octavo planeta, es un gigante de hielo con una atmósfera de hidrógeno, helio y metano que le da su color 
+                    azul característico. Tiene vientos fuertes y la Gran Mancha Oscura. Posee anillos y lunas, incluyendo Tritón, 
+                    conocido por su actividad geológica.
+                </p>
+                <button onclick="ocultarInfo('info-neptuno')">Ocultar Información</button>
+            </div>
+        </div>
+        <div class="planeta" id="pluton">
+            <img src="./img/pluton.png" alt="Plutón">
+            <h2>Plutón</h2>
+            <button onclick="mostrarInfo('info-pluton')">Saber Más</button>
+            <div class="info" id="info-pluton">
+                <p>Plutón es un planeta enano en el cinturón de Kuiper. Tiene una órbita excéntrica y su rotación tiene una forma de 
+                    huevo, lo que significa que su eje de rotación está inclinado y su período de rotación es más largo que su período 
+                    orbital. Fue reclasificado como planeta enano en 2006.
+                </p>
+                <button onclick="ocultarInfo('info-pluton')">Ocultar Información</button>
+            </div>
+        </div>
+        <div class="planeta" id="luna">
+            <img src="./img/luna.png" alt="La Luna">
+            <h2>La Luna</h2>
+            <button onclick="mostrarInfo('info-luna')">Saber Más</button>
+            <div class="info" id="info-luna">
+                <p>La Luna es el único satélite natural de la Tierra y tiene una superficie marcada por cráteres, mares y tierras altas.
+                   Siempre muestra la misma cara hacia la Tierra y afecta las mareas y algunos aspectos del clima. Ha sido explorada por 
+                   misiones espaciales y es de interés para la investigación científica y la exploración futura.</p>
+                <button onclick="ocultarInfo('info-luna')">Ocultar Información</button>
+            </div>
+        </div>
+        <!-- Nuevos Cuerpos Celestes -->
+        <div class="planeta" id="sol">
+            <img src="./img/sol.png" alt="El Sol">
+            <h2>El Sol</h2>
+            <button onclick="mostrarInfo('info-sol')">Saber Más</button>
+            <div class="info" id="info-sol">
+                <p>
+                    El Sol es la estrella central del sistema solar, una esfera de plasma que emite luz y energía. Compuesto 
+                    principalmente de hidrógeno y helio, su actividad, como las manchas solares, puede influir en las condiciones 
+                    espaciales cerca de la Tierra. Es vital para la vida en nuestro planeta y su energía se genera a través de 
+                    reacciones nucleares en su núcleo.</p>
+                <button onclick="ocultarInfo('info-sol')">Ocultar Información</button>
+            </div>
+        </div>
+        <div class="planeta" id="ceres">
+            <img src="./img/ceres.png" alt="Ceres">
+            <h2>Ceres</h2>
+            <button onclick="mostrarInfo('info-ceres')">Saber Más</button>
+            <div class="info" id="info-ceres">
+                <p>Ceres es el mayor objeto del cinturón de asteroides, siendo el único planeta enano allí y el más pequeño del sistema 
+                    solar. Tiene una superficie con cráteres y montañas, y se cree que contiene hielo de agua en algunas áreas. Ha sido
+                     explorado por misiones espaciales para comprender su composición y origen.</p>
+                <button onclick="ocultarInfo('info-ceres')">Ocultar Información</button>
+            </div>
+        </div>
+        <div class="planeta" id="eris">
+            <img src="./img/eris.png" alt="Eris">
+            <h2>Eris</h2>
+            <button onclick="mostrarInfo('info-eris')">Saber Más</button>
+            <div class="info" id="info-eris">
+                <p>Eris es el planeta enano más grande conocido, ubicado en el cinturón de Kuiper. Tiene una órbita elíptica y fue 
+                    descubierto en 2005. Se cree que está compuesto de roca y hielo. Su descubrimiento llevó a la redefinición de la 
+                    categoría de planeta en 2006.</p>
+                <button onclick="ocultarInfo('info-eris')">Ocultar Información</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/planetas.js"></script>
+</body>
+</html>
